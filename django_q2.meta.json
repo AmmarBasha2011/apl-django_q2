@@ -1,0 +1,29 @@
+{
+ "lib": "django_q2",
+ "published_words": 32,
+ "published_funcs": 32,
+ "published_consts": 0,
+ "dropped_syntax": 15,
+ "dropped_paths": [
+  "django_q.migrations.0002_auto_20150630_1624.Migration",
+  "django_q.migrations.0003_auto_20150708_1326.Migration",
+  "django_q.migrations.0004_auto_20150710_1043.Migration",
+  "django_q.migrations.0005_auto_20150718_1506.Migration",
+  "django_q.migrations.0006_auto_20150805_1817.Migration",
+  "django_q.migrations.0007_ormq.Migration",
+  "django_q.migrations.0008_auto_20160224_1026.Migration",
+  "django_q.migrations.0009_auto_20171009_0915.Migration",
+  "django_q.migrations.0010_auto_20200610_0856.Migration",
+  "django_q.migrations.0011_auto_20200628_1055.Migration",
+  "django_q.migrations.0013_task_attempt_count.Migration",
+  "django_q.migrations.0014_schedule_cluster.Migration",
+  "django_q.migrations.0015_alter_schedule_schedule_type.Migration",
+  "django_q.migrations.0017_task_cluster_alter.Migration",
+  "django_q.migrations.0018_task_success_index.Migration"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 17,
+ "after_funcs": 17,
+ "after_consts": 0,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
