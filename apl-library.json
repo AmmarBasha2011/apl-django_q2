@@ -1,20 +1,20 @@
 {
-  "name": "django_q2",
-  "package": "django-q2",
-  "version": "1.0.0",
-  "title": "مكتبة django_q2 — مكتبة django_q للغة APL للغة APL",
-  "description": "مكتبة django_q للغة APL. كلمات عربية للغة APL تلف حزمة django_q.",
-  "entry": "django_q2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-q2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_q2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_q2"
+ "name": "django_q2",
+ "package": "django-q2",
+ "version": "1.0.0",
+ "title": "مكتبة django_q2 للغة APL",
+ "description": "مكتبة django_q للغة APL. كلمات عربية للغة APL تلف حزمة django_q.",
+ "entry": "django_q2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-q2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_q2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_q2"
 }
